@@ -12,6 +12,11 @@ I'm an offensive security practitioner (OSCP+, PNPT, PJPT) with a red-team and A
 | [Usage](./Usage) | Linux | Easy | ✅ Rooted | Blind SQLi (Laravel), arbitrary file upload (CVE-2023-24249), 7-Zip list-file privesc |
 | [SecNotes](./SecNotes) | Windows | Medium | ✅ Rooted | CSRF account takeover, SMB→IIS webshell, WSL bash_history privesc |
 | [Headless](Headless/README.md) | Linux | Easy | ✅ Rooted | Blind stored XSS via User-Agent → admin cookie theft → OS command injection → sudo relative-path hijack |
+| [Editorial](./Editorial) | Linux | Easy | ✅ Rooted | Blind SSRF → internal API credential leak, Git history secrets, GitPython command injection (CVE-2022-24439) |
+| [Backend](./Backend) | Linux | Medium | ✅ Rooted | API enumeration, BOLA password reset, arbitrary file read → JWT secret, forged JWT → RCE, password in auth log |
+| [Ransom](./Ransom) | Linux | Medium | ✅ Rooted | PHP type juggling auth bypass, ZipCrypto known-plaintext attack (bkcrack), hardcoded credentials + reuse |
+| [Networked](./Networked) | Linux | Easy | ✅ Rooted | File upload bypass (double extension + magic bytes), filename command injection in cron, network-scripts sudo injection |
+| [Photobomb](./Photobomb) | Linux | Easy | ✅ Rooted | Credentials in client-side JS, blind command injection (confirmed via ICMP), sudo SETENV PATH hijack |
 |Layover | Linux | Medium | 🔒 Rooted — write-up pending retirement | — |
 | Touch | Windows | Easy | 🔒 Rooted — write-up pending retirement | — |
 
